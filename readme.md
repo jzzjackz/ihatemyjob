@@ -8,3 +8,4 @@ idk if this will ever be public
 if it is, cool ig
 but anyone could recreate this.
 it's cool though, i guess.
+for country codes: https://holidays.readthedocs.io/en/latest/#available-countries
